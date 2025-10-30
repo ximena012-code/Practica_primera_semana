@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora y Formulario</title>
+  <link rel="stylesheet" href="./css/index.css">
+</head>
+<body>
+  <section>
+    <h1>Calculadora</h1>
+    <div class="calculadora">
+      <input type="text" id="display" disabled>
+      <div class="botones">
+        <button class="boton" onclick="limpiarDisplay()">C</button>
+        <button class="boton" onclick="eliminarUltimo()">⌫</button>
+        <button class="boton" onclick="añadir('%')">%</button>
+        <button class="boton operador" onclick="añadir('/')">÷</button>
+
+        <button class="boton" onclick="añadir('7')">7</button>
+        <button class="boton" onclick="añadir('8')">8</button>
+        <button class="boton" onclick="añadir('9')">9</button>
+        <button class="boton operador" onclick="añadir('*')">×</button>
+
+        <button class="boton" onclick="añadir('4')">4</button>
+        <button class="boton" onclick="añadir('5')">5</button>
+        <button class="boton" onclick="añadir('6')">6</button>
+        <button class="boton operador" onclick="añadir('-')">−</button>
+
+        <button class="boton" onclick="añadir('1')">1</button>
+        <button class="boton" onclick="añadir('2')">2</button>
+        <button class="boton" onclick="añadir('3')">3</button>
+        <button class="boton operador" onclick="añadir('+')">+</button>
+
+        <button class="boton zero" onclick="añadir('0')">0</button>
+        <button class="boton" onclick="añadir('.')">.</button>
+        <button class="boton calcular" onclick="calcular()">=</button>
+      </div>
+    </div>
+
+    <h1>Formulario de Registro</h1>
+    <div class="Formulario">
+      <form id="registroForm">
+        <div class="form-group">
+          <label>Nombre:</label>
+          <input type="text" id="nombre" required>
+        </div>
+
+        <div class="form-group">
+          <label>Correo:</label>
+          <input type="email" id="correo" required>
+        </div>
+
+        <div class="form-group">
+          <label>Edad:</label>
+          <input type="number" id="edad" required min="1">
+        </div>
+
+        <div class="form-group">
+          <label>Contraseña:</label>
+          <input type="password" id="password" required>
+        </div>
+
+        <button type="submit" class="boton enviar">Enviar</button>
+      </form>
+
+      <div id="resultado"></div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

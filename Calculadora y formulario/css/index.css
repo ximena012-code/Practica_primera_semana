@@ -1,0 +1,143 @@
+* {
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #4d77c4, #243b55);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  min-height: 100vh; 
+  margin: 0;
+  padding: 40px 0; 
+}
+
+
+h1 {
+  color: #fff;
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.calculadora {
+  background: #1c1c1c;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+  padding: 20px;
+  width: 320px;
+  margin-bottom: 40px;
+}
+
+#display {
+  width: 100%;
+  height: 60px;
+  border: none;
+  border-radius: 10px;
+  background: #2d2d2d;
+  color: #fff;
+  font-size: 2em;
+  text-align: right;
+  padding-right: 10px;
+  margin-bottom: 15px;
+}
+
+.botones {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.boton {
+  background: #333;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 20px;
+  font-size: 1.2em;
+  transition: 0.2s;
+}
+
+.boton:hover {
+  background: #444;
+}
+
+.operador {
+  background: #aed0f0dd;
+}
+
+.operador:hover {
+  background: #676fc2;
+}
+
+.zero {
+  grid-column: span 2;
+}
+
+.calcular {
+  background: #4c5ad9;
+}
+
+.Formulario {
+  background: #fff;
+  border-radius: 15px;
+  padding: 25px;
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 10px;
+}
+
+.form-group label {
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.form-group input {
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.enviar {
+  background: #4c5ad9;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.enviar:hover {
+  background: #3a47b4;
+}
+
+#resultado {
+  margin-top: 15px;
+  text-align: center;
+  color: #243b55;
+  font-weight: bold;
+}
+
+/* 🔹 Responsive */
+@media (max-width: 768px) {
+  body {
+    height: auto;
+    padding: 20px;
+  }
+
+  .calculadora, .Formulario {
+    width: 100%;
+    max-width: 350px;
+  }
+}
